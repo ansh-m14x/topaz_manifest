@@ -25,6 +25,8 @@
   <remove-project path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr" optional="true" />
   <remove-project path="hardware/qcom-caf/sm6225/dataipa" optional="true" />
   <remove-project path="hardware/qcom-caf/sm6225/display" optional="true" />
+  <!-- libar-gsl comes from the vendor blobs; Halcyon's source copy clashes with them -->
+  <remove-project path="hardware/qcom-caf/sm6225/audio/graphservices" optional="true" />
   <project name="hardware_qcom-caf_common" path="hardware/qcom-caf/common" remote="tapas-playground" revision="16" groups="qcom">
     <!-- add guard for AOSP hardware/qcom dir -->
     <linkfile src="os_pickup_aosp.mk" dest="hardware/qcom/Android.mk" />
