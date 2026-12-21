@@ -8,9 +8,10 @@
   <remote name="tapas-playground-gitlab" fetch="https://gitlab.com/Masood-J" />
   <remote name="rexons-aosp" fetch="git@github.com:Rexons-AOSP-Projects" />
   <remote name="axion-devices" fetch="https://github.com/AxionAOSP-devices" />
+  <remote name="ansh-dt" fetch="https://github.com/ansh-m14x" /> 
 
   <!-- Device -->
-  <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="rexons-aosp" revision="evolution-dt" />
+  <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="ansh-dt" revision="17" />
   <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="tapas-playground" revision="16" />
   <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="tapas-playground" revision="16-gki" />
 
@@ -62,7 +63,7 @@
 
   <!-- Dolby & MiuiCamera -->
   <project name="android_device_xiaomi_tapas-miuicamera" path="device/xiaomi/tapas-miuicamera" remote="tapas-playground-ssh" revision="16" />
-  <project name="android_hardware_dolby" path="hardware/dolby" remote="tapas-playground" revision="lunaris" />
+  <project name="android_hardware_dolby" path="hardware/dolby" remote="ansh-dt" revision="lunaris" />
   <project name="vendor_xiaomi_tapas-miuicamera" path="vendor/xiaomi/tapas-miuicamera" remote="tapas-playground-gitlab" revision="16" />
 
   <!-- Add-on -->
