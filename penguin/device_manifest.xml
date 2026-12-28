@@ -3,6 +3,7 @@
 <manifest>
 
   <!-- Remotes -->
+  <remote name="tnf" fetch="https://github.com/topnotchfreaks" />
   <remote name="tapas-playground" fetch="https://github.com/SM6225-Android-Playground" />
   <remote name="tapas-playground-ssh" fetch="git@github.com:SM6225-Android-Playground" />
   <remote name="tapas-playground-gitlab" fetch="https://gitlab.com/Masood-J" />
@@ -36,8 +37,8 @@
   <project name="android_hardware_qcom-caf_sm6225_media" path="hardware/qcom-caf/sm6225/media" remote="tapas-playground" revision="16.2" />
 
   <!-- SEPolicy (sm6225 vendor policy nests inside Penguin's device/qcom/sepolicy_vndr) -->
-  <project name="android_device_qcom_sepolicy_vndr_sm6225" path="device/qcom/sepolicy_vndr/sm6225" remote="tapas-playground" revision="17.0" />
-  <project name="android_device_xiaomi_sepolicy" path="device/xiaomi/sepolicy" remote="tapas-playground-ssh" revision="16" />
+  <project name="android_device_qcom_sepolicy_vndr_sm6225" path="device/qcom/sepolicy_vndr/sm6225" remote="tnf" revision="lineage-24.0" />
+  <project name="device_xiaomi_sepolicy" path="device/xiaomi/sepolicy" remote="tnf" revision="16" />
 
   <!-- Dolby & MiuiCamera -->
   <project name="android_device_xiaomi_tapas-miuicamera" path="device/xiaomi/tapas-miuicamera" remote="tapas-playground-ssh" revision="16" />
