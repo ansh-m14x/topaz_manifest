@@ -31,31 +31,15 @@ cat ~/.ssh/id_ed25519.pub
 ssh -T git@github.com
 ```
 
-### 5. Clone Local Manifests
+### 5. Local Manifests
 
-Choose the branch you want to build and run the corresponding command to clone the local manifests:
+Each ROM has its own folder in `main`: `<rom>/device_manifest.xml`.
+`build_roms.sh` picks it up automatically. To do it by hand (replace `lineage` with your ROM):
 
-**For Infinity:**
 ```bash
-git clone git@github.com:Rexons-AOSP-Projects/topaz_manifest.git -b infinity .repo/local_manifests
+git clone git@github.com:ansh-m14x/topaz_manifest.git -b main .repo/topaz_manifest
+mkdir -p .repo/local_manifests
+cp .repo/topaz_manifest/lineage/device_manifest.xml .repo/local_manifests/
 ```
 
-**For Axion:**
-```bash
-git clone git@github.com:Rexons-AOSP-Projects/topaz_manifest.git -b axion .repo/local_manifests
-```
-
-**For Lunaris:**
-```bash
-git clone git@github.com:Rexons-AOSP-Projects/topaz_manifest.git -b lunaris .repo/local_manifests
-```
-
-**For Mist:**
-```bash
-git clone git@github.com:Rexons-AOSP-Projects/topaz_manifest.git -b mist .repo/local_manifests
-```
-
-**For Evolution:**
-```bash
-git clone git@github.com:Rexons-AOSP-Projects/topaz_manifest.git -b evolution .repo/local_manifests
-```
+Folders: axion, clover, crdroid, derpfest, evolution, halcyon, infinity, lightning, lineage, lunaris, mist, penguin, pixelos.

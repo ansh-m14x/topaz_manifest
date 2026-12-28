@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- topaz_manifest | lineage | LineageOS (Android 17) -->
+<manifest>
+
+  <!-- Remotes -->
+  <remote name="tnf" fetch="https://github.com/topnotchfreaks" />
+  <remote name="tapas-playground-ssh" fetch="git@github.com:SM6225-Android-Playground" />
+  <remote name="tapas-playground-gitlab" fetch="https://gitlab.com/Masood-J" />
+  <remote name="axion-devices" fetch="https://github.com/AxionAOSP-devices" />
+  <remote name="ansh-dt" fetch="https://github.com/ansh-m14x" />
+  <remote name="belowzeroiq" fetch="https://github.com/belowzeroiq" />
+
+  <!-- Device -->
+  <project name="android_device_xiaomi_tapas" path="device/xiaomi/tapas" remote="ansh-dt" revision="17-new" />
+  <project name="proprietary_vendor_xiaomi_tapas" path="vendor/xiaomi/tapas" remote="belowzeroiq" revision="17-newfw" />
+  <project name="android_device_xiaomi_tapas-kernel" path="device/xiaomi/tapas-kernel" remote="belowzeroiq" revision="17-newfw" />
+
+  <!-- Hardware (Xiaomi, Qualcomm CAF) -->
+  <project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="belowzeroiq" revision="seventeen-qpr2" />
+  <remove-project path="hardware/qcom-caf/common" />
+  <project name="hardware_qcom-caf_common" path="hardware/qcom-caf/common" remote="tnf" revision="16" groups="qcom">
+    <!-- add guard for AOSP hardware/qcom dir -->
+    <linkfile src="os_pickup_aosp.mk" dest="hardware/qcom/Android.mk" />
+    <!-- add guards for CAF repositories -->
+    <linkfile src="os_pickup_sepolicy_vndr.mk" dest="device/qcom/sepolicy_vndr/SEPolicy.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/msm8953/Android.bp" />
+    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/msm8953/Android.mk" />
+    <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/msm8996/Android.bp" />
+    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/msm8996/Android.mk" />
+    <linkfile src="os_pickup.bp" dest="hardware/qcom-caf/msm8998/Android.bp" />
+    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/msm8998/Android.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sdm660/Android.bp" />
+    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sdm660/Android.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sdm845/Android.bp" />
+    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sdm845/Android.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8150/Android.bp" />
+    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8150/Android.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8250/Android.bp" />
+    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8250/Android.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8350/Android.bp" />
+    <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm8450/audio/Android.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8450/Android.bp" />
+    <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm8550/audio/Android.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8550/Android.bp" />
+    <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm8650/audio/Android.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8650/Android.bp" />
+    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm8650/Android.mk" />
+    <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm6225/audio/Android.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm6225/Android.bp" />
+    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm6225/Android.mk" />
+  </project>
+  <project name="hardware_qcom-caf_sm6225" path="hardware/qcom-caf/sm6225" remote="belowzeroiq" revision="main" />
+
+  <!-- SEPolicy -->
+  <project name="android_device_qcom_sepolicy_vndr_sm6225" path="device/qcom/sepolicy_vndr/sm6225" remote="tnf" revision="lineage-24.0" />
+  <project name="device_xiaomi_sepolicy" path="device/xiaomi/sepolicy" remote="tnf" revision="16" />
+
+  <!-- Dolby & MiuiCamera -->
+  <project name="android_device_xiaomi_tapas-miuicamera" path="device/xiaomi/tapas-miuicamera" remote="tapas-playground-ssh" revision="17" />
+  <project name="android_hardware_dolby" path="hardware/dolby" remote="ansh-dt" revision="lunaris" />
+  <project name="vendor_xiaomi_tapas-miuicamera" path="vendor/xiaomi/tapas-miuicamera" remote="tapas-playground-gitlab" revision="16" />
+
+  <!-- Add-on -->
+  <project name="android_packages_apps_KProfiles" path="packages/apps/KProfiles" remote="axion-devices" revision="axion" />
+
+</manifest>
