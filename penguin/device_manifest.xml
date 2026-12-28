@@ -19,8 +19,8 @@
 
   <!-- Hardware (Xiaomi, Qualcomm CAF) -->
   <!-- PenguinOS/AOSPA ships no hardware/qcom-caf/* repos, so nothing to remove here. -->
-  <project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="tapas-playground" revision="lineage-23.2" />
-  <project name="hardware_qcom-caf_common" path="hardware/qcom-caf/common" remote="tapas-playground" revision="16" groups="qcom">
+  <project name="android_hardware_xiaomi" path="hardware/xiaomi" remote="belowzeroiq" revision="seventeen" />
+  <project name="hardware_qcom-caf_common" path="hardware/qcom-caf/common" remote="tnf" revision="16" groups="qcom">
     <!-- Only the sm6225 namespace/guard files are linked. The AOSP hardware/qcom guard and the
          sepolicy_vndr guard are left out on purpose: Penguin has its own device/qcom/sepolicy_vndr
          (it already contains SEPolicy.mk, so the link would clash). Add them back only if Soong asks. -->
