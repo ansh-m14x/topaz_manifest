@@ -42,4 +42,4 @@ mkdir -p .repo/local_manifests
 cp .repo/topaz_manifest/lineage/device_manifest.xml .repo/local_manifests/
 ```
 
-Folders: axion, crdroid, derpfest, evolution, halcyon, infinity, lightning, lineage, lunaris, mist, penguin, pixelos.
+Folders: axion, clover, crdroid, derpfest, evolution, halcyon, infinity, lightning, lineage, lunaris, mist, penguin, pixelos.
