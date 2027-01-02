@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Redmi Note 12 4G (tapas, also topaz) on PixelOS seventeen-qpr2 (Android 17 QPR2).
+  Redmi Note 12 4G (tapas, also topaz) on synkaeon seventeen-qpr2 (Android 17 QPR2).
   Copy this file to .repo/local_manifests/ after "repo init". See README.md.
 -->
 <manifest>
