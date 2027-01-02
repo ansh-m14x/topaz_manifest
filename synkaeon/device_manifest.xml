@@ -7,6 +7,7 @@
 
   <remote name="tapaskitchen" fetch="https://github.com/TapasKitchen" />
   <remote name="ansh-dt" fetch="https://github.com/ansh-m14x" />
+  <remote name="axion-devices" fetch="https://github.com/AxionAOSP-devices" />
 
   <!-- Device, vendor blobs, prebuilt kernel -->
   <project path="device/xiaomi/tapas" name="android_device_xiaomi_tapas" remote="tapaskitchen" revision="17" />
@@ -66,5 +67,7 @@
     repo init -g default,tapas-kernel-source
   -->
   <project path="kernel/xiaomi/tapas" name="kernel_common-android13-5.15-lts" groups="notdefault,tapas-kernel-source" remote="tapaskitchen" revision="r34" clone-depth="1" />
+  <!-- Add-on -->
+  <project name="android_packages_apps_KProfiles" path="packages/apps/KProfiles" remote="axion-devices" revision="axion" />
 
 </manifest>
